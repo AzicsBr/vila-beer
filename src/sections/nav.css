@@ -125,6 +125,11 @@
     padding: 0 16px;
   }
 
+  /* No celular, só "VILLA": o nome inteiro empurraria o botão de reservar para fora. */
+  .nav__logo span {
+    display: none;
+  }
+
   .nav__cta {
     height: 48px;
     padding: 0 20px;
